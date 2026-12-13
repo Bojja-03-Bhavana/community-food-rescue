@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7f5;
+  color: #24352d;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1050px, 92%);
+  margin: 32px auto;
+  padding-bottom: 40px;
+}
+
+/* ==================== HEADINGS ==================== */
+
+h1 {
+  margin: 0 0 18px;
+  color: #176b4d;
+  font-size: 30px;
+}
+
+h2 {
+  margin: 28px 0 16px;
+  color: #24352d;
+  font-size: 22px;
+}
+
+h3 {
+  margin: 0 0 12px;
+  color: #176b4d;
+  font-size: 20px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+/* ==================== LOGIN ==================== */
+
+.container > form {
+  max-width: 520px;
+}
+
+.container > form input,
+.container > form select {
+  margin-bottom: 12px;
+}
+
+/* ==================== INPUTS ==================== */
+
+input,
+select {
+  width: 100%;
+  padding: 12px 13px;
+  margin-bottom: 12px;
+  border: 1px solid #d4ded7;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #24352d;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #24835e;
+  box-shadow: 0 0 0 3px #24835e18;
+}
+
+input::placeholder {
+  color: #8a968f;
+}
+
+label {
+  display: block;
+  margin: 8px 0 7px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #46564d;
+}
+
+/* ==================== BUTTONS ==================== */
+
+button {
+  padding: 11px 17px;
+  border: none;
+  border-radius: 8px;
+  background: #176b4d;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #10563d;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ==================== HR ==================== */
+
+hr {
+  margin: 32px 0;
+  border: 0;
+  border-top: 1px solid #dfe8e2;
+}
+
+/* ==================== CARDS ==================== */
+
+.card {
+  margin: 16px 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e1e9e3;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #183c2910;
+}
+
+.card:hover {
+  box-shadow: 0 5px 18px #183c2918;
+}
+
+.card p {
+  margin: 8px 0;
+  color: #59675f;
+  font-size: 14px;
+}
+
+.card p strong {
+  color: #24352d;
+}
+
+/* ==================== DASHBOARD SECTIONS ==================== */
+
+.container > h2 {
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e1ebe4;
+}
+
+/* ==================== STATUS TEXT ==================== */
+
+.card p:nth-of-type(3) {
+  font-weight: 600;
+}
+
+/* ==================== RESERVATION BUTTONS ==================== */
+
+.card button {
+  margin-top: 10px;
+  margin-right: 8px;
+}
+
+/* ==================== FORM SPACING ==================== */
+
+form {
+  background: #ffffff;
+  padding: 22px;
+  border: 1px solid #e1e9e3;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #183c2910;
+  max-width: 700px;
+}
+
+form button {
+  margin-top: 8px;
+}
+
+/* ==================== LOGIN PAGE ==================== */
+
+.container > h1:first-child {
+  margin-top: 40px;
+}
+
+.container > button {
+  margin-top: 10px;
+}
+
+/* ==================== MOBILE ==================== */
+
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+    margin: 22px auto;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  form {
+    padding: 17px;
+  }
+
+  .card {
+    padding: 17px;
+  }
+
+  button {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .card button {
+    margin-right: 0;
+  }
+}
